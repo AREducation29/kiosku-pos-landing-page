@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiosku POS - Kasir Modern untuk Warung Tanpa Ribet</title>
+  <meta name="description" content="Kiosku POS membantu warung dan kios beralih ke sistem kasir digital berbasis Google Sheets. Cepat, aman, dan laporan rapi tanpa ribet!" />
+  <meta property="og:title" content="Kiosku POS - Kasir Modern untuk Warung Tanpa Ribet" />
+  <meta property="og:description" content="Digitalisasi warung dan kiosmu dengan Kiosku POS! Cepat, ringan, dan laporan otomatis." />
+  <meta property="og:image" content="https://placehold.co/1200x630/1E3A8A/FFFFFF?text=Kiosku+POS+Landing+Page" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/891/891462.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {font-family: 'Inter', sans-serif; background-color: #F8FAFC;}
+    :root {
+      --primary-blue: #1E3A8A;
+      --light-blue: #3B82F6;
+    }
+    .bg-primary {background-color: var(--primary-blue);}
+    .text-primary {color: var(--primary-blue);}
+    .btn-cta {
+      background-color: #EF4444;
+      transition: all 0.3s ease;
+    }
+    .btn-cta:hover {
+      background-color: #DC2626;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .countdown-digit {
+      background-color: var(--primary-blue);
+      color: white;
+      font-weight: 700;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.5rem;
+    }
+  </style>
+</head>
+<body class="antialiased scroll-smooth">
+
+  <!-- HERO -->
+  <header class="bg-primary text-white py-16 text-center">
+    <h1 class="text-3xl md:text-5xl font-extrabold mb-4">
+      Digitalisasi Warungmu, <span class="text-blue-300">Tertata & Siap Growth!</span>
+    </h1>
+    <p class="text-lg md:text-2xl text-indigo-200 max-w-2xl mx-auto">
+      Gunakan <strong>Kiosku POS</strong> — kasir modern berbasis <strong>Google Sheets</strong> yang cepat, aman, & ringan.
+    </p>
+    <img src="https://placehold.co/900x500/3B82F6/FFFFFF?text=Tampilan+Aplikasi+Kiosku+POS"
+         alt="Tampilan Aplikasi Kiosku POS" class="mx-auto mt-10 rounded-xl shadow-xl border-4 border-white w-11/12 md:w-2/3">
+  </header>
+
+  <!-- BENEFITS -->
+  <section class="py-16 bg-white">
+    <h2 class="text-3xl font-bold text-center text-primary mb-12">
+      Kenapa <span class="text-light-blue">Kiosku POS</span> Pilihan Tepat untuk UMKM?
+    </h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="bg-blue-50 p-6 rounded-xl shadow-lg border-l-4 border-light-blue">
+        <div class="text-4xl mb-3">⚡</div>
+        <h3 class="text-xl font-bold mb-2 text-primary">Cepat & Praktis</h3>
+        <p>Tap, bayar, cetak — selesai! Operasional harian jadi lancar tanpa ribet.</p>
+      </div>
+      <div class="bg-blue-50 p-6 rounded-xl shadow-lg border-l-4 border-light-blue">
+        <div class="text-4xl mb-3">🔒</div>
+        <h3 class="text-xl font-bold mb-2 text-primary">Data Aman</h3>
+        <p>Tersimpan otomatis di <strong>Google Sheets</strong> — kontrol penuh, tanpa server.</p>
+      </div>
+      <div class="bg-blue-50 p-6 rounded-xl shadow-lg border-l-4 border-light-blue">
+        <div class="text-4xl mb-3">📊</div>
+        <h3 class="text-xl font-bold mb-2 text-primary">Laporan Otomatis</h3>
+        <p>Penjualan, stok, & keuntungan tercatat otomatis dan bisa diexport kapan saja.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section class="py-16 bg-primary text-white text-center">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Promo Spesial Hari Ini 💥</h2>
+    <p class="text-indigo-200 mb-8 text-lg">Transformasi warungmu dengan Kiosku POS — cepat, ringan, dan terpercaya.</p>
+    <div class="bg-white text-primary p-8 rounded-2xl shadow-2xl inline-block max-w-md w-11/12 border-4 border-red-500">
+      <p class="text-gray-500 line-through">Harga Normal: Rp 350.000</p>
+      <p class="text-5xl font-extrabold text-red-600 my-2">Rp 200.000</p>
+      <p class="text-sm text-red-500 font-semibold uppercase">Hemat Rp 150.000 - Hari Ini Saja!</p>
+    </div>
+
+    <div class="mt-8">
+      <p class="text-xl font-semibold mb-2">Diskon Berakhir Dalam:</p>
+      <div id="countdown" class="flex justify-center gap-3 mb-10">
+        <span id="hours" class="countdown-digit">00</span> :
+        <span id="minutes" class="countdown-digit">00</span> :
+        <span id="seconds" class="countdown-digit">00</span>
+      </div>
+      <a href="https://wa.me/6281328013105?text=Halo%20saya%20tertarik%20Kiosku%20POS"
+         class="btn-cta text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg">
+        Ambil Diskon Sekarang
+      </a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="py-16 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold text-primary mb-12">Dipercaya oleh Ratusan <span class="text-light-blue">UMKM</span></h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <p class="italic text-gray-600 mb-4">“Sekarang laporan jualan saya rapi banget. Nggak perlu hitung manual lagi!”</p>
+        <p class="font-semibold text-primary">— Bu Rini, Pemilik Warung Sembako</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <p class="italic text-gray-600 mb-4">“Kasirnya ringan, bahkan di HP lama. Cocok buat kios kecil kayak saya.”</p>
+        <p class="font-semibold text-primary">— Pak Dedi, Kios Kelontong</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <p class="italic text-gray-600 mb-4">“Bisa lihat stok & keuntungan langsung. Bener-bener ngebantu banget!”</p>
+        <p class="font-semibold text-primary">— Sinta, Owner Kafe Cemal Cemil</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 bg-white">
+    <h2 class="text-3xl font-bold text-center text-primary mb-8">Pertanyaan yang Sering Diajukan</h2>
+    <div class="max-w-3xl mx-auto space-y-4 px-6">
+      <details class="border border-blue-100 rounded-lg p-4 bg-blue-50">
+        <summary class="font-semibold cursor-pointer">Apakah Kiosku POS bisa digunakan tanpa internet?</summary>
+        <p class="mt-2 text-gray-700">Bisa! Sistem tetap bisa mencatat transaksi secara offline, dan otomatis sinkron saat online.</p>
+      </details>
+      <details class="border border-blue-100 rounded-lg p-4 bg-blue-50">
+        <summary class="font-semibold cursor-pointer">Apakah saya perlu install aplikasi khusus?</summary>
+        <p class="mt-2 text-gray-700">Tidak perlu. Kiosku POS berbasis web app, cukup dibuka di browser HP atau laptop.</p>
+      </details>
+      <details class="border border-blue-100 rounded-lg p-4 bg-blue-50">
+        <summary class="font-semibold cursor-pointer">Apakah bisa cetak struk dan export laporan?</summary>
+        <p class="mt-2 text-gray-700">Ya, bisa cetak struk langsung via printer Bluetooth dan export laporan ke Excel/PDF.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-primary text-white py-12 text-center">
+    <h3 class="text-2xl font-bold mb-4">Siap Modernisasi Warungmu?</h3>
+    <p class="text-indigo-200 mb-6">Hubungi kami sekarang dan mulai digitalisasi warungmu hari ini!</p>
+    <a href="https://wa.me/6281328013105?text=Halo%20saya%20tertarik%20Kiosku%20POS"
+       class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full shadow-lg inline-flex items-center">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 10c0 6.075-4.925 11-11 11a10.97 10.97 0 01-5.237-1.35L3 21l1.35-1.763A10.97 10.97 0 013 10c0-6.075 4.925-11 11-11s11 4.925 11 11z" />
+      </svg>
+      Chat via WhatsApp
+    </a>
+    <p class="mt-6 text-sm text-indigo-200">&copy; 2025 Kiosku POS by AR Education. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/6281328013105?text=Halo%20saya%20tertarik%20Kiosku%20POS"
+     class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg z-50"
+     aria-label="Chat via WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12 0C5.372 0 0 5.372 0 12a11.95 11.95 0 001.664 6.04L0 24l6.25-1.64A11.95 11.95 0 0012 24c6.628 0 12-5.372 12-12S18.628 0 12 0zM12 22a9.963 9.963 0 01-5.093-1.364l-.364-.213-3.721.975.996-3.613-.237-.372A9.96 9.96 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10zm4.807-7.244c-.263-.131-1.554-.767-1.795-.854-.241-.088-.417-.131-.593.131-.175.263-.681.854-.835 1.029-.153.175-.308.197-.571.066-.263-.131-1.109-.408-2.112-1.302-.781-.696-1.307-1.556-1.462-1.819-.153-.263-.016-.406.116-.537.12-.12.263-.308.395-.462.131-.153.175-.263.263-.439.087-.175.043-.329-.022-.462-.065-.131-.593-1.429-.813-1.958-.213-.512-.43-.443-.593-.451l-.505-.009c-.176 0-.462.066-.705.329s-.924.904-.924 2.207.946 2.561 1.078 2.739c.131.175 1.858 2.842 4.514 3.982.632.272 1.124.435 1.508.558.633.201 1.209.172 1.665.104.507-.076 1.554-.636 1.774-1.25.22-.614.22-1.142.153-1.25-.065-.108-.24-.175-.503-.306z" />
+    </svg>
+  </a>
+
+  <!-- Countdown Script -->
+  <script>
+    function startCountdown() {
+      const end = new Date();
+      end.setHours(23, 59, 59);
+      setInterval(() => {
+        const now = new Date();
+        const diff = end - now;
+        if (diff <= 0) return;
+        const h = String(Math.floor(diff / 3600000)).padStart(2, "0");
+        const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, "0");
+        const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, "0");
+        document.getElementById("hours").textContent = h;
+        document.getElementById("minutes").textContent = m;
+        document.getElementById("seconds").textContent = s;
+      }, 1000);
+    }
+    startCountdown();
+  </script>
+</body>
+</html>
